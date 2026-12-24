@@ -5,25 +5,65 @@
 # Logos and posters were made for this demo. Channel/movie/series names are placeholders.
 # Note: "#live" and "#/series/..." after a link only tell the app which tab it belongs to;
 # players never send that part to the server.
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-1.png" group-title="US | Kids",Channel 1
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-2.png" group-title="US | Movies",Channel 2
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-3.png" group-title="US | Movies",Channel 3
-https://archive.org/download/Sintel/sintel-2048-stereo.mp4#live
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-4.png" group-title="UK | Entertainment",Channel 4
-https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov#live
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-5.png" group-title="UK | Entertainment",Channel 5
-https://archive.org/download/cosmos-laundromat-first-cycle/Cosmos%20Laundromat%20-%20First%20Cycle.mp4#live
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-6.png" group-title="UK | Kids",Channel 6
-https://archive.org/download/sprite-fright-2021/Sprite%20Fright%20(2021).mp4#live
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-7.png" group-title="CA | Kids",Channel 7
-https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4#live
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-8.png" group-title="CA | Entertainment",Channel 8
-https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4#live
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-9.png" group-title="Test signals",Channel 9
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-1.png" group-title="US | Entertainment",Channel 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8#live1
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-2.png" group-title="US | Entertainment",Channel 2
+https://archive.org/download/cosmos-laundromat-first-cycle/Cosmos%20Laundromat%20-%20First%20Cycle.mp4#live2
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-3.png" group-title="US | Entertainment",Channel 3
+https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4#live3
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-4.png" group-title="US | Entertainment",Channel 4
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov#live4
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-5.png" group-title="US | Entertainment",Channel 5
+https://archive.org/download/coffee-run/Coffee%20Run.mp4#live5
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-6.png" group-title="US | Entertainment",Channel 6
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4#live6
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-7.png" group-title="US | Kids",Channel 7
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4#live7
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-8.png" group-title="US | Kids",Channel 8
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4#live8
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-9.png" group-title="US | Kids",Channel 9
+https://archive.org/download/sprite-fright-2021/Sprite%20Fright%20(2021).mp4#live9
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-10.png" group-title="US | Kids",Channel 10
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4#live10
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-11.png" group-title="US | Kids",Channel 11
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4#live11
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-12.png" group-title="US | Movies",Channel 12
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8#live12
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-13.png" group-title="US | Movies",Channel 13
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4#live13
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-14.png" group-title="US | Movies",Channel 14
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov#live14
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-15.png" group-title="US | Movies",Channel 15
+https://archive.org/download/cosmos-laundromat-first-cycle/Cosmos%20Laundromat%20-%20First%20Cycle.mp4#live15
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-16.png" group-title="US | Movies",Channel 16
+https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4#live16
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-17.png" group-title="UK | Entertainment",Channel 17
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov#live17
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-18.png" group-title="UK | Entertainment",Channel 18
+https://archive.org/download/coffee-run/Coffee%20Run.mp4#live18
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-19.png" group-title="UK | Entertainment",Channel 19
+https://archive.org/download/cosmos-laundromat-first-cycle/Cosmos%20Laundromat%20-%20First%20Cycle.mp4#live19
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-20.png" group-title="UK | Entertainment",Channel 20
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8#live20
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-21.png" group-title="UK | Kids",Channel 21
+https://archive.org/download/sprite-fright-2021/Sprite%20Fright%20(2021).mp4#live21
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-22.png" group-title="UK | Kids",Channel 22
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4#live22
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-23.png" group-title="UK | Kids",Channel 23
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4#live23
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-24.png" group-title="CA | Entertainment",Channel 24
+https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4#live24
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-25.png" group-title="CA | Entertainment",Channel 25
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4#live25
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-26.png" group-title="CA | Entertainment",Channel 26
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov#live26
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-27.png" group-title="CA | Kids",Channel 27
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4#live27
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-28.png" group-title="CA | Kids",Channel 28
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4#live28
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-29.png" group-title="Test signals",Channel 29
 https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-10.png" group-title="Test signals",Channel 10
+#EXTINF:-1 tvg-id="" tvg-logo="https://mortez28.github.io/hoverline/demo/logos/channel-30.png" group-title="Test signals",Channel 30
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
 #EXTINF:-1 tvg-logo="https://mortez28.github.io/hoverline/demo/posters/movie-1.jpg" group-title="Animation",Movie 1
 https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
